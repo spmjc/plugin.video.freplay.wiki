@@ -1,7 +1,13 @@
 # Pour ajouter une chaine   
 
-## 1. Creer un module pour la chaine dans "Ressources\libs"<BR/>
+## 1. Creer un module pour la chaine dans "Ressources\libs\Channels"<BR/>
 
+Le module doit comporter ces variables  
+<ul>
+<li>title=['ARTE'] : Affichage du nom de la chaine</li>
+<li>img=['arte'] : nom utilise dans le code</li>
+<li>readyForUse=True : si le module est pret<:li>
+<ul>
 Le module doit comporter 4 fonctions:<BR/>
 <ul>
 <li>**list_shows(channel,folder)**: Utilise pour recuperer la liste des menus.  
@@ -29,8 +35,5 @@ Retourne l'URL qui devra etre lu par KODI</li>
 
 <li>**search(channel,keyWord):**</li>    
 
-## 2. Mettre a jour le module utils :  
-a-Importer le module de la chaine  
-b-globalvar.channels : Ajouter une ligne dans le tableau  
-**'tf1': ['TF1', tf1,False] = Nom utilise dans code et pour image, Nom affiche, nom du module, pret pour utilisation**  
-c-globalvar.ordered_channels : ajouter une ligne aussi
+## 2. Mettre a jour le fichier settings :  
+Copier une ligne existante
