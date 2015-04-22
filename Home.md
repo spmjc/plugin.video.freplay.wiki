@@ -4,7 +4,7 @@
 
 Le module doit comporter ces variables  
 <ul>
-<li>title=['ARTE'] : Affichage du nom de la chaine</li>
+<li>title=['ARTE'] : Affichage du nom de la chaine - Tableau permet de mettre plusieurs valeurs si le module gere plusieurs chaines ex : pluzz pour France 2, France 3,...</li>
 <li>img=['arte'] : nom utilise dans le code</li>
 <li>readyForUse=True : si le module est pret<:li>
 <ul>
